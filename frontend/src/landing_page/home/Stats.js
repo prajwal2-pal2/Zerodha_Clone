@@ -2,10 +2,10 @@ import React from "react";
 
 function Stats() {
   return (
-    <div className="container p-5 mb-5">
-      <div className="row">
+    <div className="container p-5">
+      <div className="row p-5">
         <div className="col-6 p-5">
-          <h1 className="fs-2">Trust with confidence</h1>
+          <h1 className="fs-2 mb-5">Trust with confidence</h1>
           <h2 className="fs-4">Customer First always</h2>
           <p className="text-muted">
             That's why 1.8+ crore customers trust Zerodha with ~ ₹9 lakh crores
@@ -29,11 +29,11 @@ function Stats() {
             money.
           </p>
         </div>
-        <div className="col-6">
+        <div className="col-6 p-5">
           <img src="media/image/ecosystem.png" style={{ width: "90%" }} />
           <div className="text-center">
-            <a href='' className="mx-5" style={{ textDecoration: "none" }}>Explore our products </a>
-            <a href='' style={{ textDecoration: "none" }}>Try Kite demo </a>
+            <a href='' className="mx-5" style={{ textDecoration: "none" }}>Explore our products <i className="fas fa-long-arrow-right" aria-hidden="true"></i></a>
+            <a href='' style={{ textDecoration: "none" }}>Try Kite demo <i className="fas fa-long-arrow-right" aria-hidden="true"></i></a>
           </div>
         </div>
       </div>
